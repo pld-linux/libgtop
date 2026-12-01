@@ -200,9 +200,6 @@ install -d $RPM_BUILD_ROOT%{_examplesdir}/%{name}-%{version}
 # obsoleted by pkg-config
 %{__rm} $RPM_BUILD_ROOT%{_libdir}/libgtop-2.0.la
 
-# empty (as of 2.41.4)
-%{__rm} -r $RPM_BUILD_ROOT%{_datadir}/locale/lo
-
 cp -p examples/*.c $RPM_BUILD_ROOT%{_examplesdir}/%{name}-%{version}
 
 %find_lang %{name} --all-name
