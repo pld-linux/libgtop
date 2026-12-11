@@ -6,13 +6,13 @@ Summary(pt_BR.UTF-8):	Biblioteca LibGTop
 Summary(ru.UTF-8):	Библиотека LibGTop
 Summary(uk.UTF-8):	Бібліотека LibGTop
 Name:		libgtop
-Version:	2.41.4
+Version:	2.41.5
 Release:	1
 Epoch:		1
 License:	GPL v2+
 Group:		Libraries
 Source0:	https://download.gnome.org/sources/libgtop/2.41/%{name}-%{version}.tar.xz
-# Source0-md5:	404df6436292387974a6871ff3e6cd53
+# Source0-md5:	1901f17553b8bae5b98e311a312ef0a9
 URL:		https://gitlab.gnome.org/GNOME/libgtop
 BuildRequires:	autoconf >= 2.62
 BuildRequires:	automake >= 1:1.11
